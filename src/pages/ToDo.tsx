@@ -6,7 +6,7 @@ import type { RootState } from "../redux/store";
 import { saveTasks, editTask, deleteTask } from "../redux/slices/toDoSlice";
 import { useState } from "react";
 import type { Task } from "../Types/toDoType";
-import "../pages/ToDOStyles.css";
+import "../pages/ToDoStyles.css";
 
 const ToDo = () => {
   const dispatch = useDispatch();
