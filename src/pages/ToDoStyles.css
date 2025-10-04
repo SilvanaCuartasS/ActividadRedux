@@ -1,0 +1,135 @@
+/* Contenedor general */
+.todo-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px 30px;
+  background: #f9fafb;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Título */
+.todo-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #222;
+  font-size: 1.8rem;
+}
+
+/* Inputs */
+.todo-container input {
+  width: 90%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  
+}
+
+.todo-container input:focus {
+  border-color: #4f46e5;
+  outline: none;
+  box-shadow: 0 0 4px rgba(79, 70, 229, 0.4);
+}
+
+/* Botones */
+.todo-container button {
+  padding: 10px 16px;
+  margin: 6px 4px 12px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.todo-container button:hover {
+  transform: translateY(-2px);
+}
+
+/* Botón principal */
+.todo-container button:first-of-type {
+  background: #4f46e5;
+  color: #fff;
+}
+
+.todo-container button:first-of-type:hover {
+  background: #4338ca;
+}
+
+/* Botón cancelar */
+.todo-container button:nth-of-type(2) {
+  background: #f3f4f6;
+  color: #333;
+}
+
+.todo-container button:nth-of-type(2):hover {
+  background: #e5e7eb;
+}
+
+/* Lista */
+.todo-container ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+/* Item */
+.todo-container li {
+  background: #fff;
+  padding: 14px 18px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.todo-container li h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #111;
+}
+
+.todo-container li p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Botones dentro de tareas */
+.todo-container li button {
+  margin-top: 8px;
+  margin-right: 8px;
+  background: #f3f4f6;
+  color: #333;
+}
+
+.todo-container li button:hover {
+  background: #e5e7eb;
+}
+
+.todo-container li button:last-of-type {
+  background: #ef4444;
+  color: white;
+}
+
+.todo-container li button:last-of-type:hover {
+  background: #dc2626;
+}
+
+.task-list {
+  margin-top: 20px;
+}
+
+.empty-message {
+  text-align: center;
+  padding: 20px;
+  color: #6b7280; /* gris */
+  font-size: 1rem;
+  font-style: italic;
+}
